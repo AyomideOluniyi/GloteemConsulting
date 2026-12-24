@@ -11,7 +11,7 @@ export const bookContent = {
     'Create systems that outlast your leadership tenure',
     'Lead with consistency during uncertainty and transition',
   ],
-  amazonUrl: 'https://www.amazon.co.uk/gp/aw/d/B0GK2LWNS1',
+  amazonUrl: 'https://bit.ly/LeadershipBridgeUK',
   stripeUrl: 'https://buy.stripe.com/PLACEHOLDER',
 };
 

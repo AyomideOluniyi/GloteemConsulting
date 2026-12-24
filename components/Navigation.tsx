@@ -52,11 +52,12 @@ export default function Navigation() {
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: '60px' }}>
             <Link href="/" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center' }}>
               <Image
-                src="/gtlogo/Gloteemlogo.png"
+                src="/brand/gloteem-logo-light.png"
                 alt="Gloteem Consulting"
-                width={200}
-                height={80}
-                style={{ objectFit: 'contain', height: '42px', width: 'auto', borderRadius: '4px' }}
+                width={1002}
+                height={300}
+                sizes="160px"
+                style={{ objectFit: 'contain', height: '40px', width: 'auto' }}
                 priority
               />
             </Link>
@@ -118,16 +119,17 @@ export default function Navigation() {
         <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 2rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: '76px' }}>
           <Link href="/" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center' }}>
             <Image
-              src="/gtlogo/Gloteemlogo.png"
+              src="/brand/gloteem-logo-light.png"
               alt="Gloteem Consulting"
-              width={300}
-              height={120}
-              style={{ objectFit: 'contain', height: '56px', width: 'auto', borderRadius: '6px' }}
+              width={1002}
+              height={300}
+              sizes="220px"
+              style={{ objectFit: 'contain', height: 'clamp(38px, 4.4vw, 50px)', width: 'auto' }}
               priority
             />
           </Link>
 
-          <div style={{ display: 'flex', alignItems: 'center', gap: '2.5rem' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 'clamp(1rem, 2.6vw, 2.5rem)' }}>
             {NAV_LINKS.map((link) => {
               const isActive = pathname === link.href;
               return (

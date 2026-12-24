@@ -1,12 +1,12 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import Hero from '@/components/Hero';
 import TestimonialCard from '@/components/TestimonialCard';
 import PillarCard from '@/components/PillarCard';
 import { servicePillars } from '@/content/services';
 import { testimonials } from '@/content/testimonials';
-import { bookContent } from '@/content/book';
-import { INTEGRATIONS, BRAND } from '@/config/integrations';
+import { publications } from '@/content/publications';
+import PublicationCard from '@/components/PublicationCard';
+import { INTEGRATIONS } from '@/config/integrations';
 
 export default function Home() {
   const heroButtons = [
@@ -63,7 +63,7 @@ export default function Home() {
               Our Areas of Expertise
             </h2>
           </div>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.75rem' }}>
+          <div className="pillar-grid">
             {servicePillars.map((pillar) => (
               <PillarCard key={pillar.id} pillar={pillar} minimal={true} />
             ))}
@@ -73,79 +73,21 @@ export default function Home() {
 
       <div className="divider-gold" />
 
-      {/* BOOK FEATURE */}
-      <section className="section-white section-padding">
-        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '4rem', alignItems: 'center' }}>
-            {/* Book visual */}
-            <div style={{ display: 'flex', justifyContent: 'center' }}>
-              <div
-                style={{
-                  position: 'relative',
-                  width: '260px',
-                  height: '340px',
-                  borderRadius: '8px',
-                  overflow: 'hidden',
-                  boxShadow: '0 20px 60px rgba(27,42,74,0.25), 0 8px 20px rgba(0,0,0,0.15)',
-                  flexShrink: 0,
-                }}
-              >
-                <Image
-                  src="/book-cover/the-leadership-bridge.jpeg"
-                  alt={bookContent.title}
-                  fill
-                  style={{ objectFit: 'cover' }}
-                  priority
-                />
-              </div>
-            </div>
-
-            {/* Book info */}
-            <div>
-              <p style={{ color: '#E07B39', fontWeight: '600', fontSize: '0.8rem', letterSpacing: '0.12em', textTransform: 'uppercase', marginBottom: '0.75rem' }}>
-                New Book
-              </p>
-              <h2 style={{ fontFamily: "'Playfair Display', serif", fontSize: 'clamp(1.75rem, 3.5vw, 2.5rem)', fontWeight: '700', color: '#1B2A4A', marginBottom: '0.5rem', lineHeight: '1.2' }}>
-                {bookContent.title}
-              </h2>
-              <p style={{ color: '#C9A84C', fontWeight: '600', fontSize: '1rem', marginBottom: '1.25rem' }}>
-                By {bookContent.author}
-              </p>
-              <p style={{ color: '#444', fontSize: '1rem', lineHeight: '1.75', marginBottom: '1.75rem' }}>
-                {bookContent.description}
-              </p>
-
-              <div
-                style={{
-                  backgroundColor: '#F7F5F0',
-                  borderLeft: '4px solid #C9A84C',
-                  padding: '1.25rem 1.5rem',
-                  borderRadius: '0 8px 8px 0',
-                  marginBottom: '2rem',
-                }}
-              >
-                <p style={{ fontFamily: "'Playfair Display', serif", fontSize: '1.1rem', color: '#1B2A4A', fontStyle: 'italic', margin: 0 }}>
-                  "{bookContent.pullQuote}"
-                </p>
-              </div>
-
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem' }}>
-                <a
-                  href={bookContent.amazonUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{ backgroundColor: '#E07B39', color: 'white', padding: '0.8rem 1.75rem', borderRadius: '6px', fontWeight: '600', fontSize: '0.95rem', textDecoration: 'none', display: 'inline-block' }}
-                >
-                  Buy on Amazon
-                </a>
-                <a
-                  href="/book"
-                  style={{ backgroundColor: 'transparent', color: '#1B2A4A', border: '2px solid #1B2A4A', padding: '0.8rem 1.75rem', borderRadius: '6px', fontWeight: '600', fontSize: '0.95rem', textDecoration: 'none', display: 'inline-block' }}
-                >
-                  Learn More
-                </a>
-              </div>
-            </div>
+      {/* PUBLICATIONS */}
+      <section id="publications" className="section-white section-padding">
+        <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
+          <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
+            <h2 style={{ fontFamily: "'Playfair Display', serif", fontSize: 'clamp(1.75rem, 4vw, 2.75rem)', fontWeight: '700', color: '#1B2A4A', marginBottom: '0.75rem' }}>
+              Books and Journals
+            </h2>
+            <p style={{ color: '#444', fontSize: '1.05rem', lineHeight: '1.7' }}>
+              Practical guides and guided journals by Glory Adebanjo-Taiwo.
+            </p>
+          </div>
+          <div className="publication-grid">
+            {publications.map((p) => (
+              <PublicationCard key={p.id} publication={p} />
+            ))}
           </div>
         </div>
       </section>

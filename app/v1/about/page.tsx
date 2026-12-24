@@ -1,6 +1,6 @@
 import Image from 'next/image';
-import Hero from '@/components/Hero';
-import { aboutContent } from '@/content/about';
+import Hero from '@/v1/components/Hero';
+import { aboutContent } from '@/v1/content/about';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -106,7 +106,7 @@ export default function AboutPage() {
             Book a consultation to explore how Gloteem Consulting can support your leadership journey.
           </p>
           <a
-            href="/contact"
+            href="/v1/contact"
             style={{ display: 'inline-block', backgroundColor: '#E07B39', color: 'white', padding: '0.9rem 2.25rem', borderRadius: '6px', fontWeight: '700', textDecoration: 'none', fontSize: '1rem' }}
           >
             Get in Touch

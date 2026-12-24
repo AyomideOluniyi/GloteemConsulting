@@ -5,8 +5,8 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Leadership Development, Healthcare Consultancy and Business Structure Advisory',
-  description: 'Explore leadership coaching, start-up structure advisory and healthcare consultancy services designed to strengthen systems and improve organisational performance.',
+  title: 'Leadership Development, Healthcare Consultancy and Career Support | Gloteem Consulting',
+  description: 'Explore leadership coaching, start-up structure advisory, healthcare consultancy and career development support, including CV review and interview preparation.',
 };
 
 export default function ServicesPage() {
@@ -14,7 +14,7 @@ export default function ServicesPage() {
     <main>
       <Hero
         headline="Our Services"
-        subheadline="Tailored consulting across three core pillars of expertise — priced on request to suit your organisation."
+        subheadline="Tailored consulting across four core pillars of expertise, priced on request to suit you or your organisation."
         compact={true}
       />
 
@@ -48,7 +48,7 @@ export default function ServicesPage() {
             Not Sure Where to Start?
           </h2>
           <p style={{ color: 'rgba(255,255,255,0.8)', fontSize: '1rem', lineHeight: '1.7', marginBottom: '2rem' }}>
-            Book a free consultation and we'll recommend the right service pillar for your organisation.
+            Book a free consultation and we'll recommend the right service for you or your organisation.
           </p>
           <Link
             href="/contact"

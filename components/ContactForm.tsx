@@ -78,6 +78,7 @@ export default function ContactForm() {
           <option value="Leadership Coaching">Leadership Coaching</option>
           <option value="Customer Support">Customer Support</option>
           <option value="Care Consultancy">Care Consultancy</option>
+          <option value="Career Development">Career Development</option>
           <option value="Book">Book Enquiry</option>
           <option value="General">General Enquiry</option>
         </select>
