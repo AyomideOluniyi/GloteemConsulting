@@ -1,6 +1,6 @@
 import Image from 'next/image';
-import Hero from '@/components/Hero';
-import { bookContent, playbookContent } from '@/content/book';
+import Hero from '@/v1/components/Hero';
+import { bookContent, playbookContent } from '@/v1/content/book';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -27,7 +27,7 @@ export default function BookPage() {
             {/* Cover */}
             <div style={{ display: 'flex', justifyContent: 'center' }}>
               <div style={{ position: 'relative', width: '280px', height: '370px', borderRadius: '8px', overflow: 'hidden', boxShadow: '0 24px 64px rgba(27,42,74,0.25), 0 8px 24px rgba(0,0,0,0.12)' }}>
-                <Image src="/book-cover/the-leadership-bridge.jpeg" alt={bookContent.title} fill style={{ objectFit: 'cover' }} priority />
+                <Image src="/v1/the-leadership-bridge.jpeg" alt={bookContent.title} fill style={{ objectFit: 'cover' }} priority />
               </div>
             </div>
 

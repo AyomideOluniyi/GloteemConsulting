@@ -23,11 +23,12 @@ export default function Footer() {
           <div className="footer-brand">
             <div style={{ marginBottom: '0.75rem' }}>
               <Image
-                src="/gtlogo/Gloteemlogo.png"
+                src="/brand/gloteem-logo-light.png"
                 alt={BRAND.name}
-                width={300}
-                height={120}
-                style={{ objectFit: 'contain', height: '80px', width: 'auto', borderRadius: '6px' }}
+                width={1002}
+                height={300}
+                sizes="260px"
+                style={{ objectFit: 'contain', height: '60px', width: 'auto' }}
               />
             </div>
             <p style={{ color: 'rgba(255,255,255,0.65)', fontSize: '0.875rem', lineHeight: '1.7', maxWidth: '260px', marginBottom: '1.25rem' }}>

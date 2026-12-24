@@ -22,6 +22,11 @@ const ICONS: Record<string, React.ReactNode> = {
       <path strokeLinecap="round" strokeLinejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
     </svg>
   ),
+  career: (
+    <svg width="40" height="40" fill="none" stroke="#C9A84C" strokeWidth="1.5" viewBox="0 0 24 24">
+      <path strokeLinecap="round" strokeLinejoin="round" d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2M5 7h14a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9a2 2 0 012-2zm-2 5.5c5.5 2.4 12.5 2.4 18 0M12 13v2.5" />
+    </svg>
+  ),
 };
 
 export default function PillarCard({ pillar, minimal = false }: PillarCardProps) {
@@ -85,7 +90,7 @@ export default function PillarCard({ pillar, minimal = false }: PillarCardProps)
         <div style={{ flex: 1 }}>
           <h3
             id={pillar.id}
-            style={{ fontFamily: "'Playfair Display', serif", fontSize: '1.75rem', fontWeight: '700', color: '#1B2A4A', marginBottom: '0.5rem' }}
+            style={{ scrollMarginTop: '120px', fontFamily: "'Playfair Display', serif", fontSize: '1.75rem', fontWeight: '700', color: '#1B2A4A', marginBottom: '0.5rem' }}
           >
             {pillar.name}
           </h3>

@@ -10,10 +10,13 @@ She specialises in leadership development, organisational structure design, cust
     'Bachelor of Arts in Mass Communication',
     'Masters in Human Resources',
     'Associate Member, Chartered Institute of Personnel Management of Nigeria',
-    'Chartered Institute of Personnel and Development assessment in progress',
     'Level 5 Diploma in Health and Social Care Leadership and Management',
     'Agile Project Management, Change Management and Project Management Fundamentals (APMG International)',
   ],
 
-  credentialsNote: '',
+  membership: {
+    title: 'Associate Member, CIPD',
+    description: 'Chartered Institute of Personnel and Development. Membership valid until 1 July 2027.',
+    badge: '/brand/cipd-associate-member.png',
+  },
 };

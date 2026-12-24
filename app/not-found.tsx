@@ -1,7 +1,11 @@
 import Link from 'next/link';
+import Navigation from '@/components/Navigation';
+import Footer from '@/components/Footer';
 
 export default function NotFound() {
   return (
+    <>
+    <Navigation />
     <main>
       <section style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#F7F5F0', padding: '2rem', marginTop: '76px' }}>
         <div style={{ textAlign: 'center', maxWidth: '500px' }}>
@@ -23,5 +27,7 @@ export default function NotFound() {
         </div>
       </section>
     </main>
+    <Footer />
+    </>
   );
 }

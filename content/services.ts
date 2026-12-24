@@ -60,6 +60,24 @@ export const servicePillars: ServicePillar[] = [
     ],
     icon: 'care',
   },
+  {
+    id: 'career',
+    name: 'Career Development & Professional Support',
+    shortDescription:
+      'For professionals preparing for a new role, a promotion or a change of direction.',
+    targetAudience:
+      'Professionals at any stage of their career',
+    servicesIncluded: [
+      'Professional CV review and development',
+      'Cover letter and supporting statement review',
+      'Interview preparation',
+      'Career coaching and professional mentoring',
+    ],
+    keyOutcomes: [
+      'Stronger applications, better prepared interviews and a clear plan for your next step.',
+    ],
+    icon: 'career',
+  },
 ];
 
-export const serviceIntro = `Gloteem Consulting offers three core pillars of expertise, each designed to address unique organisational challenges and opportunities. All service pricing is on request — we tailor our approach to your specific needs.`;
+export const serviceIntro = `Gloteem Consulting offers four core pillars of expertise, each designed to address unique organisational challenges and opportunities. All service pricing is on request — we tailor our approach to your specific needs.`;
