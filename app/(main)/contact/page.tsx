@@ -130,7 +130,7 @@ export default function ContactPage() {
           {[
             { q: 'What is the typical response time?', a: 'We aim to respond to all enquiries within 2 business days.' },
             { q: 'How much do your services cost?', a: "All service pricing is tailored to your specific needs. During your consultation, we'll discuss your requirements and provide a customised proposal." },
-            { q: 'Do you work with organisations outside the UK?', a: 'Yes — we work internationally. Whether in-person or virtual, we adapt to your location and needs.' },
+            { q: 'Do you work with organisations outside the UK?', a: 'Yes, we work internationally. Whether in-person or virtual, we adapt to your location and needs.' },
             { q: 'How do I get started?', a: 'Simply fill out the form, or click the booking link to schedule a free consultation directly.' },
           ].map((item, i) => (
             <div key={i} style={{ backgroundColor: 'white', borderRadius: '10px', padding: '1.5rem 1.75rem', marginBottom: '1rem', boxShadow: '0 1px 4px rgba(0,0,0,0.05)', border: '1px solid rgba(201,168,76,0.15)' }}>

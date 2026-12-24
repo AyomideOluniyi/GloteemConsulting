@@ -21,9 +21,9 @@ export const playbookContent = {
   tagline: 'Build Structured, Compassionate Customer Support Systems',
   description: `A practical digital playbook for healthcare founders and support leads who want to build structured, compassionate customer support systems from the ground up.`,
   whatYouGet: [
-    'Customer Support Playbook for Healthcare Startups (PDF) — Your complete guide to building structured, compassionate customer support systems',
-    'Editable Handover Templates (Word document) — Ready to use templates for shift handovers and query tracking, based on real healthcare support workflows',
-    'How to Use the Templates Guide (PDF) — Step by step guidance on implementing effective handovers in your support team',
+    'Customer Support Playbook for Healthcare Startups (PDF): Your complete guide to building structured, compassionate customer support systems',
+    'Editable Handover Templates (Word document): Ready to use templates for shift handovers and query tracking, based on real healthcare support workflows',
+    'How to Use the Templates Guide (PDF): Step by step guidance on implementing effective handovers in your support team',
   ],
   payhipUrl: 'https://payhip.com/b/6A3av',
 };

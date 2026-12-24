@@ -80,4 +80,4 @@ export const servicePillars: ServicePillar[] = [
   },
 ];
 
-export const serviceIntro = `Gloteem Consulting offers four core pillars of expertise, each designed to address unique organisational challenges and opportunities. All service pricing is on request — we tailor our approach to your specific needs.`;
+export const serviceIntro = `Gloteem Consulting offers four core pillars of expertise, each designed to address unique organisational challenges and opportunities. All service pricing is on request, and we tailor our approach to your specific needs.`;

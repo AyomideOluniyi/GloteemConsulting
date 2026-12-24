@@ -13,6 +13,6 @@ export const testimonials: Testimonial[] = [
   {
     name: 'Bisola Adenike',
     quote:
-      "Working with Gloteem Consulting was one of the best decisions we made for our organisation. The clarity she brought to our structure, the way she engaged our team — it was genuinely transformative. Glory doesn't just consult, she leads from alongside you.",
+      "Working with Gloteem Consulting was one of the best decisions we made for our organisation. The clarity she brought to our structure, the way she engaged our team, it was genuinely transformative. Glory doesn't just consult, she leads from alongside you.",
   },
 ];
