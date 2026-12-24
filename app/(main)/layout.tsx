@@ -1,6 +1,5 @@
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
-import VersionToggle from '@/components/VersionToggle';
 
 // Loaded with a link tag because the build drops the @import in globals.css.
 const FONTS_URL =
@@ -13,7 +12,6 @@ export default function MainLayout({ children }: Readonly<{ children: React.Reac
       <Navigation />
       {children}
       <Footer />
-      <VersionToggle />
     </>
   );
 }
