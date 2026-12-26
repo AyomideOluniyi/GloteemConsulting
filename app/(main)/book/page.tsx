@@ -3,6 +3,8 @@ import Hero from '@/components/Hero';
 import { bookContent, playbookContent } from '@/content/book';
 import { publications } from '@/content/publications';
 import PublicationCard from '@/components/PublicationCard';
+import { leadershipBridgeReviews } from '@/content/reviews';
+import ReviewCard from '@/components/ReviewCard';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -89,6 +91,23 @@ export default function BookPage() {
                 </a>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* READER REVIEWS: The Leadership Bridge */}
+      <section style={{ backgroundColor: 'white', padding: '0 2rem 5rem' }}>
+        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
+          <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
+            <h2 style={{ fontFamily: "'Playfair Display', serif", fontSize: 'clamp(1.5rem, 3.5vw, 2.25rem)', fontWeight: '700', color: '#1B2A4A', marginBottom: '0.5rem' }}>
+              What Readers Say
+            </h2>
+            <p style={{ color: '#666', fontSize: '0.95rem', margin: 0 }}>Amazon reviews of The Leadership Bridge</p>
+          </div>
+          <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '1.5rem' }}>
+            {leadershipBridgeReviews.map((r) => (
+              <ReviewCard key={r.name} review={r} />
+            ))}
           </div>
         </div>
       </section>
