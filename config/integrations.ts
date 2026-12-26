@@ -19,9 +19,9 @@ export const INTEGRATIONS = {
     personal: 'gloryadebanjo21@gmail.com',
   },
   social: {
-    linkedin: 'https://www.linkedin.com/in/gloryat/',
-    youtube: 'https://www.youtube.com/@gloryadebanjo517',
-    facebook: 'https://www.facebook.com/share/17ymTbwLG8/',
+    linkedin: 'https://www.linkedin.com/company/gloteem-consulting-ltd/',
+    youtube: 'https://www.youtube.com/@GloteemConsultinguk',
+    facebook: 'https://www.facebook.com/profile.php?id=61597805392697',
     instagram: 'https://www.instagram.com/glory.adebanjo',
   },
   domain: 'gloteemconsulting.com',
