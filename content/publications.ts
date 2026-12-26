@@ -26,7 +26,7 @@ export const publications: Publication[] = [
     cover: '/publications/the-leadership-bridge.jpg',
     coverWidth: 844,
     coverHeight: 1350,
-    cta: { label: 'Explore Book', url: 'https://bit.ly/LeadershipBridgeUK' },
+    cta: { label: 'Explore Book', url: 'https://selar.com/78f6p812d2' },
   },
   {
     id: 'beyond-response-time',
@@ -57,10 +57,10 @@ export const publications: Publication[] = [
     id: 'clarity-and-growth-journal',
     title: 'Clarity and Growth Journal: Thirty Day Digital Edition',
     format: 'Digital journal',
-    description: 'A guided digital journal for reflection, personal development and intentional growth, available through Nestuge.',
+    description: 'A guided digital journal for reflection, personal development and intentional growth, available through Selar.',
     cover: '/publications/clarity-and-growth-journal.jpg',
     coverWidth: 900,
     coverHeight: 675,
-    cta: { label: 'Get Your Copy', url: 'https://nestuge.me/gloteemconsultingltd' },
+    cta: { label: 'Get Your Copy', url: 'https://selar.com/16e681r59b' },
   },
 ];

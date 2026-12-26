@@ -74,10 +74,10 @@ export default function BookPage() {
               </ul>
 
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem' }}>
-                <a href={bookContent.amazonUrl} target="_blank" rel="noopener noreferrer"
+                <a href={bookContent.selarUrl} target="_blank" rel="noopener noreferrer"
                   style={{ backgroundColor: '#E07B39', color: 'white', padding: '0.85rem 2rem', borderRadius: '6px', fontWeight: '700', textDecoration: 'none', fontSize: '1rem', display: 'inline-block', boxShadow: '0 4px 14px rgba(224,123,57,0.35)' }}
                 >
-                  Buy on Amazon →
+                  Buy on Selar →
                 </a>
                 <a
                   href="https://read.amazon.co.uk/sample/B0GK2LWNS1?f=1&l=en_GB&r=d4eada89&rid=DJE7V68WZNWKWPKK599B&sid=520-9095145-6084664&cid=A282VEL9C9IA98&ref_=litb_m"
@@ -155,7 +155,7 @@ export default function BookPage() {
             Practical frameworks for building trust, driving change, and delivering excellence.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <a href={bookContent.amazonUrl} target="_blank" rel="noopener noreferrer"
+            <a href={bookContent.selarUrl} target="_blank" rel="noopener noreferrer"
               style={{ display: 'inline-block', backgroundColor: '#E07B39', color: 'white', padding: '0.9rem 2rem', borderRadius: '6px', fontWeight: '700', textDecoration: 'none', fontSize: '1rem' }}
             >
               The Leadership Bridge
