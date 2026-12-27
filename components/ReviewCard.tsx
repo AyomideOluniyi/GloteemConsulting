@@ -4,8 +4,8 @@ export default function ReviewCard({ review }: { review: BookReview }) {
   return (
     <div
       style={{
-        flex: '1 1 280px',
-        maxWidth: '350px',
+        breakInside: 'avoid',
+        marginBottom: '1.5rem',
         backgroundColor: '#F7F5F0',
         borderLeft: '4px solid #C9A84C',
         borderRadius: '0 12px 12px 0',
@@ -19,10 +19,12 @@ export default function ReviewCard({ review }: { review: BookReview }) {
       <h3 style={{ fontFamily: "'Playfair Display', serif", fontWeight: '700', color: '#1B2A4A', fontSize: '1.1rem', lineHeight: '1.35', marginBottom: '0.6rem' }}>
         {review.title}
       </h3>
-      <p style={{ color: '#333', fontSize: '0.95rem', lineHeight: '1.7', fontStyle: 'italic', marginBottom: '1.1rem' }}>
-        {review.quote}
-      </p>
-      <p style={{ color: '#1B2A4A', fontWeight: '700', fontSize: '0.95rem', margin: 0 }}>{review.name}</p>
+      {review.quote.split('\n').map((para, i) => (
+        <p key={i} style={{ color: '#333', fontSize: '0.95rem', lineHeight: '1.7', fontStyle: 'italic', marginBottom: '0.75rem' }}>
+          {para}
+        </p>
+      ))}
+      <p style={{ color: '#1B2A4A', fontWeight: '700', fontSize: '0.95rem', margin: '1.1rem 0 0' }}>{review.name}</p>
       {review.verified && <p style={{ color: '#666', fontSize: '0.8rem', marginTop: '0.2rem' }}>Verified Purchase</p>}
     </div>
   );

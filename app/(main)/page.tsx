@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import Hero from '@/components/Hero';
 import TestimonialCard from '@/components/TestimonialCard';
@@ -5,7 +6,6 @@ import PillarCard from '@/components/PillarCard';
 import { servicePillars } from '@/content/services';
 import { testimonials } from '@/content/testimonials';
 import { publications } from '@/content/publications';
-import PublicationCard from '@/components/PublicationCard';
 import { INTEGRATIONS } from '@/config/integrations';
 
 export default function Home() {
@@ -84,10 +84,17 @@ export default function Home() {
               Practical guides and guided journals by Glory Adebanjo-Taiwo.
             </p>
           </div>
-          <div className="publication-grid">
+          <div className="cover-row">
             {publications.map((p) => (
-              <PublicationCard key={p.id} publication={p} />
+              <Link key={p.id} href="/book">
+                <Image src={p.cover} alt={`${p.title} cover`} width={p.coverWidth} height={p.coverHeight} sizes="240px" />
+              </Link>
             ))}
+          </div>
+          <div style={{ textAlign: 'center', marginTop: '2.5rem' }}>
+            <Link href="/book" className="publication-cta" style={{ display: 'inline-block', padding: '0.85rem 2rem' }}>
+              View All Books
+            </Link>
           </div>
         </div>
       </section>

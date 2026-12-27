@@ -12,6 +12,9 @@ export const metadata: Metadata = {
   description: 'Books and journals by Glory Adebanjo-Taiwo, including The Leadership Bridge, Beyond Response Time and The Leadership Edge.',
 };
 
+// The Leadership Bridge has its own section at the top of the page.
+const otherPublications = publications.filter((p) => p.id !== 'the-leadership-bridge');
+
 export default function BookPage() {
   return (
     <main>
@@ -21,24 +24,11 @@ export default function BookPage() {
         compact={true}
       />
 
-      {/* All publications */}
-      <section className="section-white section-padding">
-        <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
-          <div className="publication-grid">
-            {publications.map((p) => (
-              <PublicationCard key={p.id} publication={p} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <div className="divider-gold" />
-
-      {/* BOOK 1: The Leadership Bridge */}
-      <section style={{ backgroundColor: 'white', padding: '5rem 2rem' }}>
+      {/* FEATURED: The Leadership Bridge */}
+      <section id="the-leadership-bridge" style={{ backgroundColor: 'white', padding: '5rem 2rem' }}>
         <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
           <p style={{ color: '#E07B39', fontWeight: '600', fontSize: '0.8rem', letterSpacing: '0.12em', textTransform: 'uppercase', marginBottom: '2.5rem', textAlign: 'center' }}>
-            Inside The Leadership Bridge
+            Featured Book
           </p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '5rem', alignItems: 'flex-start' }}>
             {/* Cover */}
@@ -79,7 +69,7 @@ export default function BookPage() {
                 <a href={bookContent.selarUrl} target="_blank" rel="noopener noreferrer"
                   style={{ backgroundColor: '#E07B39', color: 'white', padding: '0.85rem 2rem', borderRadius: '6px', fontWeight: '700', textDecoration: 'none', fontSize: '1rem', display: 'inline-block', boxShadow: '0 4px 14px rgba(224,123,57,0.35)' }}
                 >
-                  Buy on Selar →
+                  Get Your Copy
                 </a>
                 <a
                   href="https://read.amazon.co.uk/sample/B0GK2LWNS1?f=1&l=en_GB&r=d4eada89&rid=DJE7V68WZNWKWPKK599B&sid=520-9095145-6084664&cid=A282VEL9C9IA98&ref_=litb_m"
@@ -104,9 +94,25 @@ export default function BookPage() {
             </h2>
             <p style={{ color: '#666', fontSize: '0.95rem', margin: 0 }}>Amazon reviews of The Leadership Bridge</p>
           </div>
-          <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '1.5rem' }}>
+          <div className="review-columns">
             {leadershipBridgeReviews.map((r) => (
               <ReviewCard key={r.name} review={r} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <div className="divider-gold" />
+
+      {/* Other books and journals */}
+      <section className="section-white section-padding">
+        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
+          <h2 style={{ fontFamily: "'Playfair Display', serif", fontSize: 'clamp(1.5rem, 3.5vw, 2.25rem)', fontWeight: '700', color: '#1B2A4A', marginBottom: '2.5rem', textAlign: 'center' }}>
+            More Books and Journals
+          </h2>
+          <div className="publication-grid publication-grid-three">
+            {otherPublications.map((p) => (
+              <PublicationCard key={p.id} publication={p} />
             ))}
           </div>
         </div>
@@ -153,7 +159,7 @@ export default function BookPage() {
                 <a href={playbookContent.payhipUrl} target="_blank" rel="noopener noreferrer"
                   style={{ backgroundColor: '#1B2A4A', color: 'white', padding: '0.85rem 2rem', borderRadius: '6px', fontWeight: '700', textDecoration: 'none', fontSize: '1rem', display: 'inline-block', boxShadow: '0 4px 14px rgba(27,42,74,0.25)' }}
                 >
-                  Get the Playbook →
+                  Get Your Copy
                 </a>
                 <span style={{ color: '#888', fontSize: '0.875rem' }}>Instant digital download</span>
               </div>

@@ -311,6 +311,37 @@ h1, h2, h3, h4, h5, h6 {
 }
 .publication-cta:hover { background-color: #2B4070; }
 
+@media (min-width: 1100px) {
+  .publication-grid-three { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Reader reviews */
+.review-columns { columns: 1; column-gap: 1.5rem; }
+@media (min-width: 768px) {
+  .review-columns { columns: 2; }
+}
+
+/* Book covers on the homepage */
+.cover-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+@media (min-width: 768px) {
+  .cover-row { grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+}
+.cover-row a { display: flex; align-items: center; justify-content: center; }
+.cover-row img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 4px;
+  box-shadow: 0 14px 34px rgba(27,42,74,0.28);
+}
+
 /* CIPD membership */
 .membership {
   display: flex;

@@ -26,7 +26,7 @@ export const publications: Publication[] = [
     cover: '/publications/the-leadership-bridge.jpg',
     coverWidth: 844,
     coverHeight: 1350,
-    cta: { label: 'Explore Book', url: 'https://selar.com/78f6p812d2' },
+    cta: { label: 'Get Your Copy', url: 'https://selar.com/78f6p812d2' },
   },
   {
     id: 'beyond-response-time',
@@ -36,7 +36,7 @@ export const publications: Publication[] = [
     cover: '/publications/beyond-response-time.jpg',
     coverWidth: 844,
     coverHeight: 1350,
-    cta: { label: 'Explore Book', url: 'https://www.amazon.co.uk/dp/B0HQYKXHVN' },
+    cta: { label: 'Get Your Copy', url: 'https://www.amazon.co.uk/dp/B0HQYKXHVN' },
     editions: [
       { label: 'Kindle', url: 'https://www.amazon.co.uk/dp/B0HQYKXHVN' },
       { label: 'Paperback', url: 'https://www.amazon.co.uk/dp/1919448535' },
